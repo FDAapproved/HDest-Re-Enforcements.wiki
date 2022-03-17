@@ -1,0 +1,104 @@
+# HDEST RE-ENFORCEMENTS
+## Preface
+Are you tired of fighting the limited Doom 1 and 2 rogue's gallery? Do you wish that common grunts carried more than just assault rifles and sub-machineguns? If you are, then, re-enforcements have arrived. 
+## Console Variables (CVARS)
+The following cvars are used by HDEST RE-ENFORCEMENTS for controlling monster spawns and behavior:
+## HELL-SQUIRES
+### squ_regulars_spawn_bias
+```
+- default:     49, (1 in 50),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not Hell Squires replace Doom Imps (and their chance to appear). 
+```
+### squ_fireballers_spawn_bias
+```
+- default:      9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not Hell Squires replace Doom Mage Imps (and their chance to appear).
+```
+### squ_healers_spawn_bias
+```
+- default:     19, (1 in 20),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not Hell Squires replace Doom Healer Imps (and their chance to appear).
+```
+### squ_persistent_spawning
+```
+- default:     true, (enabled)
+- enabled:     true,
+- disabled:    false
+
+Description:
+Whether or not Hell Squires spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Hell Squires.
+```
+## MIMIC BARRELS
+### brl_barrel_spawn_bias
+```
+- default:     49, (1 in 50),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not MimicBarrels replace HDBarrels (and their chance to appear).
+```
+### brl_firecan_spawn_bias
+```
+- default:     49, (1 in 50),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not MimicCans replace HDFireCans (and their chance to appear).
+```
+### brl_barrel_bale_bias
+```
+- default:     -2, (vanilla),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not MimicBarrels can be possessed (and their chance to do so).
+```
+### brl_firecan_fire_bias
+```
+- default:     -2, (vanilla),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+
+Description:
+Whether or not MimicCans can be possessed (and their chance to do so).
+```
+### brl_persistent_spawning
+```
+- default:     true, (enabled)
+- enabled:     true,
+- disabled:    false
+
+Description:
+Whether or not Mimic Barrels/Mimic Cans can replace spawns after a map loads. Use this if a map continuously spawns new barrel actors. 
+```
+### brl_obviousness
+```
+- default:     false, (disabled)
+- enabled:      true,
+- disabled:    false
+
+Description:
+Whether or not Mimic Barrels/Mimic Cans that have moved will look different than normal barrels/cans respectively. Enable if you want a mimic's presence to be better telegraphed.  
+```
