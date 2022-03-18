@@ -146,3 +146,57 @@ Description:
 ```
 Description:
 - Whether or not Pistol Zombies spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Pistol Zombies.
+## REVOLVER ZOMBIES
+### rvz_autos_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Revolver Zombies replace Auto ZM66 Zombies (and their chance to appear).
+### rvz_semis_spawn_bias
+```
+- default:     4, (1 in 5),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Revolver Zombies replace Semi ZM66 Zombies (and their chance to appear).
+### rvz_smgs_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Revolver Zombies replace sub-machinegun Zombies (and their chance to appear).
+### rvz_corpse_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Revolver Zombies Corpses replace Zombie Corpses (and their chance to appear).
+### rvz_355_chance_bias
+```
+- default:     49, (1 in 50),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Revolver Zombies load .355 rounds (and their chance to appear).
+### rvz_persistent_spawning
+```
+- default:     false, (disabled)
+- enabled:      true,
+- disabled:    false
+```
+Description:
+- Whether or not Revolver Zombies spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Revolver Zombies.
