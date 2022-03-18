@@ -35,6 +35,9 @@ Description:
 ```
 Description:
 - Whether or not Hell Squires spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Hell Squires.
+
+
+
 ## MIMIC BARRELS
 ### brl_barrel_spawn_bias
 ```
@@ -88,6 +91,9 @@ Description:
 ```
 Description:
 - Whether or not Mimic Barrels/Mimic Cans that have moved will look different than normal barrels/cans respectively. Enable if you want a mimic's presence to be better telegraphed.  
+
+
+
 ## PISTOL ZOMBIES
 ### psz_autos_spawn_bias
 ```
@@ -142,6 +148,9 @@ Description:
 ```
 Description:
 - Whether or not Pistol Zombies spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Pistol Zombies.
+
+
+
 ## REVOLVER ZOMBIES
 ### rvz_autos_spawn_bias
 ```
