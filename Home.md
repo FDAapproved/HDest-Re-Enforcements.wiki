@@ -33,8 +33,8 @@ Description:
 - Whether or not Hell Squires replace Doom Healer Imps (and their chance to appear).
 ### squ_persistent_spawning
 ```
-- default:     true, (enabled)
-- enabled:     true,
+- default:     false, (disabled)
+- enabled:      true,
 - disabled:    false
 ```
 Description:
@@ -140,8 +140,8 @@ Description:
 - Whether or not Pistol Zombies can have selectfire (and their chance to appear).
 ### psz_persistent_spawning
 ```
-- default:     true, (enabled)
-- enabled:     true,
+- default:     false, (disabled)
+- enabled:      true,
 - disabled:    false
 ```
 Description:
