@@ -97,7 +97,7 @@ Description:
 ## PISTOL ZOMBIES
 ### psz_autos_spawn_bias
 ```
-- default:     9, (1 in 10),
+- default:      9, (1 in 10),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -106,7 +106,7 @@ Description:
 - Whether or not Pistol Zombies replace Auto ZM66 Zombies (and their chance to appear).
 ### psz_semis_spawn_bias
 ```
-- default:     4, (1 in 5),
+- default:      4, (1 in 5),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -115,7 +115,7 @@ Description:
 - Whether or not Pistol Zombies replace Semi ZM66 Zombies (and their chance to appear).
 ### psz_smgs_spawn_bias
 ```
-- default:     9, (1 in 10),
+- default:      9, (1 in 10),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -124,7 +124,7 @@ Description:
 - Whether or not Pistol Zombies replace sub-machinegun Zombies (and their chance to appear).
 ### psz_corpse_spawn_bias
 ```
-- default:     9, (1 in 10),
+- default:      9, (1 in 10),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -154,7 +154,7 @@ Description:
 ## REVOLVER ZOMBIES
 ### rvz_autos_spawn_bias
 ```
-- default:     9, (1 in 10),
+- default:      9, (1 in 10),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -163,7 +163,7 @@ Description:
 - Whether or not Revolver Zombies replace Auto ZM66 Zombies (and their chance to appear).
 ### rvz_semis_spawn_bias
 ```
-- default:     4, (1 in 5),
+- default:      4, (1 in 5),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -172,7 +172,7 @@ Description:
 - Whether or not Revolver Zombies replace Semi ZM66 Zombies (and their chance to appear).
 ### rvz_smgs_spawn_bias
 ```
-- default:     9, (1 in 10),
+- default:      9, (1 in 10),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
@@ -181,7 +181,7 @@ Description:
 - Whether or not Revolver Zombies replace sub-machinegun Zombies (and their chance to appear).
 ### rvz_corpse_spawn_bias
 ```
-- default:     9, (1 in 10),
+- default:      9, (1 in 10),
 - enabled:     >1,
 - disabled:    -1,
 - replace-all:  0,
