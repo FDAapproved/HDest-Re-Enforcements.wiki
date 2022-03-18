@@ -92,3 +92,57 @@ Description:
 ```
 Description:
 - Whether or not Mimic Barrels/Mimic Cans that have moved will look different than normal barrels/cans respectively. Enable if you want a mimic's presence to be better telegraphed.  
+## PISTOL ZOMBIES
+### psz_autos_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Pistol Zombies replace Auto ZM66 Zombies (and their chance to appear).
+### psz_semis_spawn_bias
+```
+- default:     4, (1 in 5),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Pistol Zombies replace Semi ZM66 Zombies (and their chance to appear).
+### psz_smgs_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Pistol Zombies replace sub-machinegun Zombies (and their chance to appear).
+### psz_corpse_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Pistol Zombies Corpses replace Zombie Corpses (and their chance to appear).
+### psz_firemode_chance_bias
+```
+- default:     49, (1 in 50),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Pistol Zombies can have selectfire (and their chance to appear).
+### psz_persistent_spawning
+```
+- default:     true, (enabled)
+- enabled:     true,
+- disabled:    false
+```
+Description:
+- Whether or not Pistol Zombies spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Pistol Zombies.
