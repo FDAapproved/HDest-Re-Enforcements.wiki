@@ -1,4 +1,32 @@
 The following cvars are used by HDEST RE-ENFORCEMENTS for controlling monster spawns and behavior:
+## BIOMECHANOIDS
+### bio_spawn_bias
+```
+- default:     9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Biomechs replace Arachnotrons (and their chance to appear). 
+### bio_major_spawn_bias
+```
+- default:      9, (1 in 10),
+- enabled:     >1,
+- disabled:    -1,
+- replace-all:  0,
+```
+Description:
+- Whether or not Biomechs are replaced with Biomech Majors (and their chance to appear).
+### bio_persistent_spawning
+```
+- default:     false, (disabled)
+- enabled:      true,
+- disabled:    false
+```
+Description:
+- Whether or not Biomechs spawn after a map is loaded. Enable this for Icon of Sin cubes to spawn Biomechs.
+
 ## HELL-SQUIRES
 ### squ_regulars_spawn_bias
 ```
